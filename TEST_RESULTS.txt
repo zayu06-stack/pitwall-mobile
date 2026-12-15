@@ -1,0 +1,22 @@
+PITWALL MOBILE v1 - QA RESULTS
+
+PASSED:
+  - 22 named core checks (including stress iterations: 500 handovers and
+    1,000 lap count checkpoints).
+  - Browser user-interface tests executed through headless Chromium on a
+    mobile viewport using an inlined application test fixture. Navigation
+    in the testing environment is blocked; the fixture tested real DOM
+    interactions, not remote hosting or service-worker installation.
+  - UI checks covered setup, first and second handovers, stopwatch shorthand,
+    +10 sec correction, live clock source, lap correction, same-driver pit,
+    direct editing of a historical stint, rest warning, settings edits,
+    stored-state restoration and browser JavaScript exceptions.
+  - 320/375/390/430px responsive checks: no horizontal overflow on setup.
+  - JS parser syntax and offline cache asset existence.
+
+NOT YET VERIFIED:
+  - Real iPhone Safari installation and Home Screen startup.
+  - Service worker taking control and restoring offline after a real phone
+    loses connectivity (must be tested in Airplane Mode on a device).
+  - iPhone-specific background clock retention and OS eviction behavior.
+  - Official timing accuracy or race-rule certification.
